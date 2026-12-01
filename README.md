@@ -78,6 +78,9 @@ TypeScript declarations are bundled. `require()` and ESM named imports work with
 
 ## Compatibility
 
+For Node.js projects using the Interceptor Keyboard Mouse READ driver, use the [READ Node.js SDK and installation guide](https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ#nodejs). This adapter uses the classic Keyboard & Mouse driver.
+
+
 - Devices **1–10 are keyboards**, **11–20 are mouse devices**. Query connected devices instead of assuming a particular ID; IDs belong to the current capture.
 - Get devices by family, inspect hardware IDs, set keyboard/mouse state filters, synthesize or forward scan codes, movement, buttons and wheel data.
 - Async and synchronous waits; one outstanding wait per context. Async waits leave the JS event loop available. `destroy()` cancels a pending async wait and restores passthrough.
