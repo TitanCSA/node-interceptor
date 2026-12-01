@@ -78,7 +78,7 @@ TypeScript declarations are bundled. `require()` and ESM named imports work with
 
 ## Compatibility
 
-For Node.js projects using the Interceptor Keyboard Mouse READ driver, use the [READ Node.js SDK and installation guide](https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ#nodejs). This adapter uses the classic Keyboard & Mouse driver.
+For Node.js projects using the Interceptor Keyboard Mouse READ driver, use the [READ Node.js SDK and installation guide](https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ#install-a-binding). This adapter uses the classic Keyboard & Mouse driver.
 
 
 - Devices **1–10 are keyboards**, **11–20 are mouse devices**. Query connected devices instead of assuming a particular ID; IDs belong to the current capture.
