@@ -5,3 +5,6 @@ build/
 *.zip
 *.pdb
 *.log
+/driver/*
+!/driver/InterceptorSetup.exe
+!/driver/InterceptorSetupConsole.exe
